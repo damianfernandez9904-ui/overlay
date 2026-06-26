@@ -1,0 +1,14 @@
+{
+  leftPlayer: "FOX",
+  rightPlayer: "KARA",
+
+  leftScore: 1,
+  rightScore: 2,
+
+  round: "Winners Finals",
+
+  leftSponsor: "",
+  rightSponsor: "",
+
+  theme: "mk1"
+}
